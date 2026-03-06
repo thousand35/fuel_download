@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel Master ダウンロード</title>
+    <style>
+        /* アプリのテーマカラーに合わせた水色基調のデザイン */
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+            text-align: center; 
+            padding: 50px 20px; 
+            background-color: #f0f4f8; 
+            color: #333; 
+        }
+        .card { 
+            background: white; 
+            padding: 35px; 
+            border-radius: 20px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+            max-width: 450px; 
+            margin: auto; 
+        }
+        h1 { 
+            color: #0288d1; /* インプレッサ・ブルーに近い青 */
+            font-size: 28px; 
+            margin-bottom: 5px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .subtitle { 
+            color: #78909c; 
+            font-size: 14px; 
+            margin-bottom: 30px; 
+            letter-spacing: 1px;
+        }
+        /* ボタンのデザイン：グラデーションで高級感を */
+        .btn { 
+            display: inline-block; 
+            background: linear-gradient(135deg, #03a9f4, #0288d1);
+            color: white; 
+            padding: 20px 40px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            font-size: 18px; 
+            margin: 25px 0; 
+            transition: 0.3s; 
+            box-shadow: 0 5px 15px rgba(2, 136, 209, 0.3); 
+        }
+        .btn:hover { 
+            background: linear-gradient(135deg, #0288d1, #01579b);
+            transform: translateY(-3px); 
+            box-shadow: 0 8px 20px rgba(2, 136, 209, 0.4);
+        }
+        .guide { 
+            text-align: left; 
+            background: #e1f5fe; 
+            padding: 20px; 
+            border-radius: 15px; 
+            font-size: 14px; 
+            line-height: 1.7; 
+            border: 1px solid #b3e5fc; 
+        }
+        .guide h2 { 
+            font-size: 17px; 
+            margin-top: 0; 
+            color: #0277bd; 
+            display: flex; 
+            align-items: center; 
+            gap: 8px;
+        }
+        .step { 
+            margin-bottom: 12px; 
+            display: block; 
+            border-bottom: 1px dashed #b3e5fc; 
+            padding-bottom: 8px; 
+        }
+        .step:last-child { border-bottom: none; }
+        .highlight { font-weight: bold; color: #01579b; }
+        .footer-note { font-size: 11px; color: #90a4ae; margin-top: 25px; line-height: 1.4; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⛽ Fuel Master</h1>
+        <div class="subtitle">燃費管理・家計分析ツール</div>
+        
+        <p>最新のAndroid用アプリ(APK)をダウンロードして、愛車の管理を始めましょう。</p>
+
+        <a href="https://github.com/thousand35/fuel_master/releases/latest/download/app-release.apk" class="btn">最新版をダウンロード</a>
+
+        <div class="guide">
+            <h2>⚙️ インストール手順</h2>
+            <span class="step">① 「ダウンロード」ボタンを押し、APKファイルを保存します。</span>
+            <span class="step">② スマホの<span class="highlight">「ファイル」アプリ</span>を開き、<span class="highlight">「ダウンロード」</span>フォルダを確認します。</span>
+            <span class="step">③ <span class="highlight">「app-release.apk」</span>をタップして起動します。</span>
+            <span class="step">④ Androidの警告が出た場合は、指示に従い「この提供元のアプリを許可」を一時的にONにしてインストールを完了させてください。</span>
+        </div>
+        
+        <div class="footer-note">
+            ※本アプリはGoogle Playストア外の配布ですが、個人開発による安全なツールです。<br>
+            ※インストール後は「設定」から許可をオフに戻しても問題ありません。
+        </div>
+    </div>
+</body>
+</html>
